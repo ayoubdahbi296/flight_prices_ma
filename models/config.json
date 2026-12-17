@@ -1,0 +1,1 @@
+{"seuil": 0.09424947948940997, "cols": ["days_to_departure", "distance_km", "dep_hour", "dow_sin", "dow_cos", "hour_sin", "hour_cos", "is_weekend", "is_peak", "is_round_trip", "dep_time_missing", "airline", "fare_description", "route"]}

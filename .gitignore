@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environnements
+.venv/
+venv/
+env/
+
+# OS / editeurs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Projet - archives / sauvegardes
+_archive/
+*.zip
+
+# Donnees brutes volumineuses (captures JSON) - garder en local, trop lourd pour GitHub
+data/raw/raw_json/
+
+# Logs / temporaires
+*.log

@@ -1,0 +1,17 @@
+# Dépendances de l'application Streamlit (flight_prices_ma)
+#
+# Les pipelines .joblib ont été sérialisés avec scikit-learn 1.9.1
+# (environnement d'entraînement : Python 3.14, pandas 3.0.2, numpy 2.4.4,
+# scipy 1.18.1, joblib 1.6.0).
+# Installer scikit-learn==1.9.1 pour éviter les avertissements de version
+# (InconsistentVersionWarning) au chargement des modèles.
+#
+# Interface testée localement avec streamlit 1.68.0 et pydeck 0.9.4.
+
+streamlit==1.68.0
+pandas==3.0.2
+numpy==2.4.4
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+pydeck==0.9.4

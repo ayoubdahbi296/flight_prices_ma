@@ -1,0 +1,22 @@
+iata_code,name,municipality,iso_country,latitude_deg,longitude_deg,type
+BRU,Brussels Airport,Zaventem,BE,50.901402,4.48444,large_airport
+NRN,Weeze (Niederrhein) Airport,Weeze,DE,51.601362,6.141228,large_airport
+MAN,Manchester Airport,"Manchester, Greater Manchester",GB,53.349375,-2.279521,large_airport
+STN,London Stansted Airport,"London, Essex",GB,51.884998,0.235,large_airport
+AGA,Al Massira Airport,Agadir (Temsia),MA,30.322478,-9.412003,large_airport
+FEZ,Fes Saïss International Airport,Saïss,MA,33.927299,-4.97796,large_airport
+OUD,Oujda Angads Airport,Ahl Angad,MA,34.789558,-1.926041,large_airport
+RBA,Rabat-Salé Airport,Rabat,MA,34.051498,-6.75152,large_airport
+CMN,Mohammed V International Airport,Casablanca,MA,33.3675,-7.58997,large_airport
+NDR,Nador Al Aaroui International Airport,Al Aaroui,MA,34.9888,-3.02821,large_airport
+RAK,Marrakesh Menara Airport,Marrakesh,MA,31.604807,-8.035788,large_airport
+TNG,Tangier Ibn Battuta Airport,Tangier,MA,35.731741,-5.921459,large_airport
+BCN,Josep Tarradellas Barcelona-El Prat Airport,Barcelona,ES,41.2971,2.07846,large_airport
+MAD,Adolfo Suárez Madrid–Barajas Airport,Madrid,ES,40.493407,-3.572249,large_airport
+AGP,Málaga-Costa del Sol Airport,Málaga,ES,36.678234,-4.500208,large_airport
+VLC,Valencia Airport,Valencia,ES,39.489162,-0.480961,large_airport
+TLS,Toulouse-Blagnac Airport,Toulouse/Blagnac,FR,43.629101,1.36382,large_airport
+LYS,Lyon Saint-Exupéry Airport,"Colombier-Saugnieu, Rhône",FR,45.725996,5.090139,large_airport
+MRS,Marseille Provence Airport,"Marignane, Bouches-du-Rhône",FR,43.438088,5.2125,large_airport
+BGY,Il Caravaggio International Airport,Orio al Serio (BG),IT,45.669362,9.708851,large_airport
+OPO,Francisco de Sá Carneiro Airport,Porto,PT,41.2481002808,-8.68138980865,large_airport
