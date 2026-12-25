@@ -91,7 +91,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
-**Important :** `requirements.txt` épingle `scikit-learn==1.9.1`, version avec laquelle les modèles `.joblib` ont été sérialisés (avec pandas 3.0.2, numpy 2.4.4, scipy 1.18.1, joblib 1.6.0). Charger les modèles avec une autre version de scikit-learn peut produire un `InconsistentVersionWarning` et n'est pas recommandé pour la reproductibilité.
+**Important :** `requirements.txt` épingle `scikit-learn==1.8.0`, version avec laquelle les modèles `.joblib` fonctionnent (avec pandas 3.0.2, numpy 2.4.4, scipy 1.18.1, joblib 1.6.0). La version 1.9.1 ne sait pas recharger ces pipelines (erreur de chargement) ; utiliser `requirements.txt` pour la reproductibilité.
 
 ## Sources des données
 
